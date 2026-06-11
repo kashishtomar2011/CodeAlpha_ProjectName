@@ -1,0 +1,1 @@
+stock:APPL, quantity:50, total price:9000
